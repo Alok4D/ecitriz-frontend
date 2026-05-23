@@ -1,10 +1,12 @@
 /* eslint-disable @next/next/no-img-element */
 "use client";
 
-import React, { useState } from "react";
+import { useState } from "react";
 import { Search, ChevronDown } from "lucide-react";
+export const dynamic = "force-dynamic";
 
 const TraineeList = () => {
+
   const [currentPage, setCurrentPage] = useState(1);
   const [filterType, setFilterType] = useState("all");
   const itemsPerPage = 11;

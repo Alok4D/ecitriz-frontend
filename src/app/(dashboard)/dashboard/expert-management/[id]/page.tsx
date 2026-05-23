@@ -1,5 +1,6 @@
 "use client";
 
+export const dynamic = "force-dynamic";
 import { ChevronDown, AlertCircle, Search } from "lucide-react";
 import { useState } from "react";
 

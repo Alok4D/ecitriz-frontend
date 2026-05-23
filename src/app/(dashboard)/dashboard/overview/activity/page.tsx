@@ -12,6 +12,8 @@ import { TableProvider } from "@/features/table/components/TableProvider";
 import { SortDirection } from "@/features/table/types/table.type";
 import Link from "next/link";
 
+export const dynamic = "force-dynamic";
+
 /* ================= TYPES ================= */
 
 type Subscriber = {

@@ -8,6 +8,7 @@ import {
 } from "@/features/admin/settings/constants";
 import { cn } from "@/lib/utils";
 import Link from "next/link";
+export const dynamic = "force-dynamic";
 
 type Props = {
   searchParams: Promise<Record<string, string | string[] | undefined>>;

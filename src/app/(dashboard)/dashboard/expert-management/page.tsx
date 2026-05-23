@@ -1,5 +1,7 @@
 /* eslint-disable @next/next/no-async-client-component */
+
 "use client";
+
 import Pagination from "@/features/table/components/Pagination";
 import {
   Table,
@@ -13,6 +15,8 @@ import { TableProvider } from "@/features/table/components/TableProvider";
 import { SortDirection } from "@/features/table/types/table.type";
 import { cn } from "@/lib/utils";
 import Link from "next/link";
+
+export const dynamic = "force-dynamic";
 
 type OrderStatus = "Processing" | "Shipped" | "In Route" | "Delivered";
 

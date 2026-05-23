@@ -1,3 +1,5 @@
+export const dynamic = "force-dynamic";
+
 import { getContacts } from "@/features/admin/contact/actions/get-contacts";
 import Pagination from "@/features/table/components/Pagination";
 import SearchField from "@/features/table/components/SearchField"; 
